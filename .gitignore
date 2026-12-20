@@ -1,0 +1,5 @@
+dist/
+roms/*
+!roms/11c.bin
+node_modules/
+__pycache__/
